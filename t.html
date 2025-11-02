@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenSpace Club</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-green-50 flex flex-col min-h-screen">
+
+  
+  <header class="bg-green-500 text-black p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">GreenSpace Club</h1>
+    <nav>
+      <a href="#" class="mx-2 hover:underline">Home</a>
+      <a href="#add" class="mx-2 hover:underline">Add Activity</a>
+      <a href="#my" class="mx-2 hover:underline">My Activities</a>
+    </nav>
+  </header>
+
+  <section class="text-center bg-green-100 p-6">
+    <h2 class="text-xl font-semibold">Plan and track your club activities efficiently.</h2>
+  </section>
+
+  
+  <section id="add" class="p-6 flex-1">
+    <form id="activityForm" class="bg-white p-4 rounded shadow max-w-md mx-auto space-y-3">
+      <input id="actName" type="text" placeholder="Activity Name" class="border p-2 w-full rounded" required>
+      <input id="actDate" type="date" class="border p-2 w-full rounded" required>
+      <input id="actTime" type="time" class="border p-2 w-full rounded" required>
+      <textarea id="actDesc" placeholder="Description" class="border p-2 w-full rounded"></textarea>
+      <button type="submit" class="bg-green-600 text-white w-full p-2 rounded hover:bg-green-700">Add Activity</button>
+    </form>
+    <p id="msg" class="text-center text-green-700 mt-2"></p>
+  </section>
+
+  
+  <section id="my" class="p-6">
+    <h3 class="text-lg font-bold text-center mb-3">My Activities</h3>
+    <div id="activityList" class="grid gap-4 sm:grid-cols-2 md:grid-cols-3"></div>
+  </section>
+
+  
+  <footer class="bg-green-600 text-white text-center p-3 mt-auto">
+    &copy; 2025 GreenSpace Club
+  </footer>
+</body>
+</html>
